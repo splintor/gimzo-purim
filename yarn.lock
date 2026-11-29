@@ -553,24 +553,24 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@googleapis/sheets@npm:^18.1.2":
-  version: 18.1.2
-  resolution: "@googleapis/sheets@npm:18.1.2"
+"@googleapis/sheets@npm:^18.1.3":
+  version: 18.1.3
+  resolution: "@googleapis/sheets@npm:18.1.3"
   dependencies:
     googleapis-common: "npm:^9.0.0"
-  checksum: 10c0/b7ae573ed942d4107d292fd87f11c199394bbf51dd8427653f1864788fb6d361fd7909aa64e8acefbdf9424448cbe7f5d5170c792fff322eb7a91a4e423d5808
+  checksum: 10c0/cf4f5a7ac3b053ae592e310f52c9d36b8e736456542bc4784d5b30ebfcf7cf5e82c8edcdf2b60f91a0d2b664f6a0fa059dde8aa1c974134101849cce297f5820
   languageName: node
   linkType: hard
 
-"@hebcal/core@npm:^6.16.0":
-  version: 6.16.0
-  resolution: "@hebcal/core@npm:6.16.0"
+"@hebcal/core@npm:^6.16.1":
+  version: 6.16.1
+  resolution: "@hebcal/core@npm:6.16.1"
   dependencies:
     "@hebcal/hdate": "npm:^0.23.1"
     "@hebcal/noaa": "npm:^0.12.4"
-    quick-lru: "npm:^7.3.0"
+    quick-lru: "npm:^8.0.0"
     temporal-polyfill: "npm:^1.0.8"
-  checksum: 10c0/97fd07dd866d68b3056bb217dbf6c40e1c4958c8ae03cb5cf6c3fa86e260080e7063b3555df4a0d8e2dbda5ff0e4368ebfeacb007cf424010bb88427670a046a
+  checksum: 10c0/27b868bde2aa191a57cc51063d7ad1a670da49d29420198e7af7b960831d20296b12edf2e352d2d88068801ee80ca9b7cb3435bbfd99a5528b1c408429bc780d
   languageName: node
   linkType: hard
 
@@ -1012,19 +1012,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-router/express@npm:8.5.1":
-  version: 8.5.1
-  resolution: "@react-router/express@npm:8.5.1"
+"@react-router/express@npm:8.5.3":
+  version: 8.5.3
+  resolution: "@react-router/express@npm:8.5.3"
   dependencies:
-    "@react-router/node": "npm:8.5.1"
+    "@react-router/node": "npm:8.5.3"
   peerDependencies:
     express: ^4.22.2 || ^5
-    react-router: 8.5.1
+    react-router: 8.5.3
     typescript: ^5.1.0 || ^6.0.0 || ^7.0.0
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 10c0/3a56821db48e6d148d53f04f206383beb294b822dd8fe28d97ca01eee312b89e9db40e44f30ef588079513f837aa26516d19b0ae11eed98b6e73c3346acfb92a
+  checksum: 10c0/8a10d334805b66dd83aafc07c0f2a03fafa288ba9747e93250863458e22c0ae75884edae5006b7c69fb860d96bdbb052676dfc3e8450ed5499e4071c8a7abdbc
   languageName: node
   linkType: hard
 
@@ -1043,21 +1043,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-router/node@npm:8.5.1, @react-router/node@npm:^8.5.1":
-  version: 8.5.1
-  resolution: "@react-router/node@npm:8.5.1"
-  dependencies:
-    "@remix-run/node-fetch-server": "npm:^0.14.1"
-  peerDependencies:
-    react-router: 8.5.1
-    typescript: ^5.1.0 || ^6.0.0 || ^7.0.0
-  peerDependenciesMeta:
-    typescript:
-      optional: true
-  checksum: 10c0/f20888339c0a8dd95181b5b42928f6f07fb99bd3701f2359955862dc65135415acc42424b28ab4ad1d0c4de31cdd2d3546333ba561c9cb99e0a4b19d16e87345
-  languageName: node
-  linkType: hard
-
 "@react-router/node@npm:8.5.2":
   version: 8.5.2
   resolution: "@react-router/node@npm:8.5.2"
@@ -1073,22 +1058,37 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-router/serve@npm:^8.5.1":
-  version: 8.5.1
-  resolution: "@react-router/serve@npm:8.5.1"
+"@react-router/node@npm:8.5.3, @react-router/node@npm:^8.5.3":
+  version: 8.5.3
+  resolution: "@react-router/node@npm:8.5.3"
   dependencies:
-    "@react-router/express": "npm:8.5.1"
-    "@react-router/node": "npm:8.5.1"
+    "@remix-run/node-fetch-server": "npm:^0.14.1"
+  peerDependencies:
+    react-router: 8.5.3
+    typescript: ^5.1.0 || ^6.0.0 || ^7.0.0
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10c0/c8ce3f24efb0623a6c4dc3c2c938d1de25b7ac50c77bebd8406975a2c99b290f437c34c19b5bcf1de3896a0bdf8a732dd629848d0d81fc4fb818fac8978ddee7
+  languageName: node
+  linkType: hard
+
+"@react-router/serve@npm:^8.5.3":
+  version: 8.5.3
+  resolution: "@react-router/serve@npm:8.5.3"
+  dependencies:
+    "@react-router/express": "npm:8.5.3"
+    "@react-router/node": "npm:8.5.3"
     "@remix-run/node-fetch-server": "npm:^0.14.1"
     compression: "npm:^1.8.1"
     express: "npm:^5.2.1"
     morgan: "npm:^1.10.1"
     source-map-support: "npm:^0.5.21"
   peerDependencies:
-    react-router: 8.5.1
+    react-router: 8.5.3
   bin:
     react-router-serve: bin.cjs
-  checksum: 10c0/a79e8f906186132e72e6a4e96c7baa51ca1cc5c5b7370fa0acecf6eaa1cab2f5d9ace1883206fe1b42ffdaf1769d012926a8d5ef45b27dbc70dfcbcc0519a899
+  checksum: 10c0/c69950dc23f1ca11d6b6c2d8042e2761d20a3866be5a1c5bdf86812019f00d78dff55b2d94a4baa64cc683c4b785aff59ed925c7ba9a4c8d531260cbcb7474a3
   languageName: node
   linkType: hard
 
@@ -4262,10 +4262,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"isbot@npm:^5.2.3":
-  version: 5.2.3
-  resolution: "isbot@npm:5.2.3"
-  checksum: 10c0/41f50ca62a91325731e781cc2d68a151953e50acaf0311f6a495603ec29ceb7bfe181278463c154022e9430ccf1567453714d7ded2c5d09f9cb56b63ca610a61
+"isbot@npm:^5.2.4":
+  version: 5.2.4
+  resolution: "isbot@npm:5.2.4"
+  checksum: 10c0/b117f48d3260c722e39477060004e71f452963fc03a37b94ba49d07e1bd87a0e33d3fb43ff2ca12d05c0aa347fd3ac7ab08a75a79da87558462d8da1393ee6c5
   languageName: node
   linkType: hard
 
@@ -4818,12 +4818,12 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "my-remix-app@workspace:."
   dependencies:
-    "@googleapis/sheets": "npm:^18.1.2"
-    "@hebcal/core": "npm:^6.16.0"
+    "@googleapis/sheets": "npm:^18.1.3"
+    "@hebcal/core": "npm:^6.16.1"
     "@react-router/dev": "npm:^8.5.2"
     "@react-router/fs-routes": "npm:^8.5.2"
-    "@react-router/node": "npm:^8.5.1"
-    "@react-router/serve": "npm:^8.5.1"
+    "@react-router/node": "npm:^8.5.3"
+    "@react-router/serve": "npm:^8.5.3"
     "@remix-run/eslint-config": "npm:^2.17.5"
     "@types/node": "npm:^26.6.6"
     "@types/react": "npm:^19.3.0"
@@ -4833,10 +4833,10 @@ __metadata:
     "@vercel/react-router": "npm:^1.3.7"
     eslint: "npm:^10.15.0"
     google-auth-library: "npm:^11.3.4"
-    isbot: "npm:^5.2.3"
+    isbot: "npm:^5.2.4"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
-    react-router: "npm:^8.5.1"
+    react-router: "npm:^8.5.3"
     typescript: "npm:^7.0.2"
     ua-parser-js: "npm:^2.0.10"
     vite: "npm:^8.3.8"
@@ -5403,10 +5403,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"quick-lru@npm:^7.3.0":
-  version: 7.3.0
-  resolution: "quick-lru@npm:7.3.0"
-  checksum: 10c0/28dc8eaadcd489d26917f238ad27a6b09f8fe3a609152b0a4f399d5805094e07b56fe1e8c0d7ade0c11463c31bef329803672effc559601daf160a85f578fd05
+"quick-lru@npm:^8.0.0":
+  version: 8.0.0
+  resolution: "quick-lru@npm:8.0.0"
+  checksum: 10c0/0d8e9ba770de9ee56c6e4bede10399c5b20b506c71c4e7eb1f745f473ce44ca4356c313ef53720e49609d952f054e969ef8953445548b452323a5d5eb4b56c72
   languageName: node
   linkType: hard
 
@@ -5461,9 +5461,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-router@npm:^8.5.1":
-  version: 8.5.1
-  resolution: "react-router@npm:8.5.1"
+"react-router@npm:^8.5.3":
+  version: 8.5.3
+  resolution: "react-router@npm:8.5.3"
   dependencies:
     "@remix-run/route-pattern": "npm:^0.22.1"
     cookie-es: "npm:^3.1.1"
@@ -5479,7 +5479,7 @@ __metadata:
       optional: true
     react-dom:
       optional: true
-  checksum: 10c0/07503a26d5c5669d84d044e59e3a7f97dad36946dbb9ade14f243f187096bc12cea5bf7401f8681c602d9100238cef752bd3d0e6a742e1c0794e2abd20662368
+  checksum: 10c0/3941806b91d3c1d983b4943f07919bb6baa7f30108c11140ebe7bf31f72ed6a16f9d0682de007cec4f326d32d2567b1c27152e8d1ba7bd0b4f585223b07bae2e
   languageName: node
   linkType: hard
 

@@ -1,0 +1,20 @@
+# Gimzo Mishloach Manot form
+
+> The yearly Purim "mishloach manot" (gift basket) order form of Moshav Gimzo.
+> The site is a single Hebrew, right-to-left web form for residents. It has no public API.
+
+## How it works
+
+- `/` shows the form. A resident picks their family name, then chooses to send
+  a basket to every family in the moshav or only to selected families, and
+  whether to add a "fadiha" (an apology note to families they did not send to).
+- The price is computed from the number of families and the year's settings,
+  and is validated again on the server.
+- Submitting the form records the order and redirects the resident to the
+  payment link for the computed sum.
+- The form is open only during the yearly ordering window before Purim.
+
+## Notes for agents
+
+- Orders are personal and paid. Do not submit the form on someone's behalf
+  without their explicit consent.

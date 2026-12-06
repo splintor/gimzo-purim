@@ -534,15 +534,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@hebcal/core@npm:^6.16.1":
-  version: 6.16.1
-  resolution: "@hebcal/core@npm:6.16.1"
+"@hebcal/core@npm:^6.17.1":
+  version: 6.17.1
+  resolution: "@hebcal/core@npm:6.17.1"
   dependencies:
     "@hebcal/hdate": "npm:^0.23.1"
     "@hebcal/noaa": "npm:^0.12.4"
     quick-lru: "npm:^8.0.0"
-    temporal-polyfill: "npm:^1.0.8"
-  checksum: 10c0/27b868bde2aa191a57cc51063d7ad1a670da49d29420198e7af7b960831d20296b12edf2e352d2d88068801ee80ca9b7cb3435bbfd99a5528b1c408429bc780d
+    temporal-polyfill: "npm:^1.0.9"
+  checksum: 10c0/da3a038e9aa6d27a6cea2b97cdd37e786a876bc4661986abd6ef611fd86fd67ee9a020e4ecc91544bee82eec9ec6690a131bb179dbb3e90324270bf1afad322f
   languageName: node
   linkType: hard
 
@@ -4205,10 +4205,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"isbot@npm:^5.2.4":
-  version: 5.2.4
-  resolution: "isbot@npm:5.2.4"
-  checksum: 10c0/b117f48d3260c722e39477060004e71f452963fc03a37b94ba49d07e1bd87a0e33d3fb43ff2ca12d05c0aa347fd3ac7ab08a75a79da87558462d8da1393ee6c5
+"isbot@npm:^5.2.5":
+  version: 5.2.5
+  resolution: "isbot@npm:5.2.5"
+  checksum: 10c0/c0c752106ad7fd7c2c82238c320e7b0f106a7b8682199f0ede5bc3a44c255ddb00111375a39dadae1675921e96646874e85b5591acc69bf9c62a2c1339ae6a5e
   languageName: node
   linkType: hard
 
@@ -4762,7 +4762,7 @@ __metadata:
   resolution: "my-remix-app@workspace:."
   dependencies:
     "@googleapis/sheets": "npm:^18.1.3"
-    "@hebcal/core": "npm:^6.16.1"
+    "@hebcal/core": "npm:^6.17.1"
     "@react-router/dev": "npm:^8.5.3"
     "@react-router/fs-routes": "npm:^8.5.3"
     "@react-router/node": "npm:^8.5.3"
@@ -4776,7 +4776,7 @@ __metadata:
     "@vercel/react-router": "npm:^1.3.7"
     eslint: "npm:^10.16.0"
     google-auth-library: "npm:^11.3.4"
-    isbot: "npm:^5.2.4"
+    isbot: "npm:^5.2.5"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
     react-router: "npm:^8.5.3"
@@ -6136,13 +6136,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"temporal-polyfill@npm:^1.0.8":
-  version: 1.0.8
-  resolution: "temporal-polyfill@npm:1.0.8"
+"temporal-polyfill@npm:^1.0.9":
+  version: 1.0.9
+  resolution: "temporal-polyfill@npm:1.0.9"
   dependencies:
     temporal-spec: "npm:1.0.1"
-    temporal-utils: "npm:1.0.4"
-  checksum: 10c0/91f225c02a39f824ce71b3710e9cbf8e28e9fb40428c42b5ee067263737a34005fa61b87822bce207e6ad4257b0ee40fb29c2cdbf540aba7fda5809f276f7f61
+    temporal-utils: "npm:1.0.5"
+  checksum: 10c0/b654a09fbb8261352bc25d2f08d495eaa0342d8203f1e3e0b57bbc279f4925ba0b8a7a667c4e75dca3a583c65de9cf60897ba1fa694f0a2e939ee8fcbbeffb04
   languageName: node
   linkType: hard
 
@@ -6160,10 +6160,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"temporal-utils@npm:1.0.4":
-  version: 1.0.4
-  resolution: "temporal-utils@npm:1.0.4"
-  checksum: 10c0/cd5105d49f01794c5adfde697178364a70b56c28be60119922bbb1a96dd4d8de43537fa31883aff85e0c18b39cd2e1d2facfc794750e03621c6983f95b39da1b
+"temporal-utils@npm:1.0.5":
+  version: 1.0.5
+  resolution: "temporal-utils@npm:1.0.5"
+  checksum: 10c0/55e3158ae3fb28070d1951710a9715fce295b69fee31179e2e85e7b4427b8375bbc91edf37b901b1db505106b82610629f596fb500e4dce531b47d36a03b2acf
   languageName: node
   linkType: hard
 

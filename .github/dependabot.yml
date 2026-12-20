@@ -7,6 +7,12 @@ updates:
       day: "sunday"
     open-pull-requests-limit: 5
     groups:
+      # react-router packages must move in lockstep (dev + prod deps), or typegen breaks the build
+      react-router:
+        patterns:
+          - "react-router"
+          - "@react-router/*"
+          - "@vercel/react-router"
       remix:
         patterns:
           - "@remix-run/*"

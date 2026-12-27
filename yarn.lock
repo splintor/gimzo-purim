@@ -1761,11 +1761,11 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vercel/react-router@npm:^1.3.10":
-  version: 1.3.10
-  resolution: "@vercel/react-router@npm:1.3.10"
+"@vercel/react-router@npm:^1.3.12":
+  version: 1.3.12
+  resolution: "@vercel/react-router@npm:1.3.12"
   dependencies:
-    "@vercel/static-config": "npm:3.4.7"
+    "@vercel/static-config": "npm:3.4.9"
     ts-morph: "npm:12.0.0"
   peerDependencies:
     "@react-router/dev": 7
@@ -1773,19 +1773,19 @@ __metadata:
     isbot: 5
     react: ">=18"
     react-dom: ">=18"
-  checksum: 10c0/059510d3ca2b760d9634059c5dd8fc9aeb6a8c94674eef87e11b283a4046006e4b1b7a123fe874ea56f38fef167ccc6ef65565efd6d50b19aefadffd0e35d1fb
+  checksum: 10c0/0c17d9ff34e89adaaea9429113bbf05fcec76c72e75bec11e87a80c835f28e73899274ee1c3c697d58cef658da1c804e78e76fedc407f212dfa8d2095043568d
   languageName: node
   linkType: hard
 
-"@vercel/static-config@npm:3.4.7":
-  version: 3.4.7
-  resolution: "@vercel/static-config@npm:3.4.7"
+"@vercel/static-config@npm:3.4.9":
+  version: 3.4.9
+  resolution: "@vercel/static-config@npm:3.4.9"
   dependencies:
     ajv: "npm:8.6.3"
     json-schema-to-ts: "npm:1.6.4"
     oxc-parser: "npm:0.121.0"
     ts-morph: "npm:12.0.0"
-  checksum: 10c0/41f4bc708c6737e891864c0c7c8e7329d08abe55cf67983066967752df35a399cbdfb88d3eae0ca7171d228780fe8bdb2f947d871b467d36b8ba81e12e288e06
+  checksum: 10c0/9cb83b10832f6a86624157c8c2775df94b89d2197d17b2b676ba7e563e77058e9af310053a06bd6de2037b85f71208ef50076d3048a4ca44e8c5c6f07a728cf4
   languageName: node
   linkType: hard
 
@@ -4764,7 +4764,7 @@ __metadata:
     "@types/react-dom": "npm:^19.3.0"
     "@types/ua-parser-js": "npm:^0.7.39"
     "@vercel/analytics": "npm:^2.0.1"
-    "@vercel/react-router": "npm:^1.3.10"
+    "@vercel/react-router": "npm:^1.3.12"
     eslint: "npm:^10.17.0"
     google-auth-library: "npm:^11.4.1"
     isbot: "npm:^5.2.6"

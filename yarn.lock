@@ -534,22 +534,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@hebcal/core@npm:^6.17.1":
-  version: 6.17.1
-  resolution: "@hebcal/core@npm:6.17.1"
+"@hebcal/core@npm:^6.17.2":
+  version: 6.17.2
+  resolution: "@hebcal/core@npm:6.17.2"
   dependencies:
-    "@hebcal/hdate": "npm:^0.23.1"
+    "@hebcal/hdate": "npm:^0.23.3"
     "@hebcal/noaa": "npm:^0.12.4"
     quick-lru: "npm:^8.0.0"
     temporal-polyfill: "npm:^1.0.9"
-  checksum: 10c0/da3a038e9aa6d27a6cea2b97cdd37e786a876bc4661986abd6ef611fd86fd67ee9a020e4ecc91544bee82eec9ec6690a131bb179dbb3e90324270bf1afad322f
+  checksum: 10c0/bf5aadfed874317c8b763d3893a98cc0af063172ad3f66ef735198d5fe9e4e2d046d3daa72e5461f0d18a4aeb3db8663bea52f0dd834e5ae013191dd7dbb8650
   languageName: node
   linkType: hard
 
-"@hebcal/hdate@npm:^0.23.1":
-  version: 0.23.1
-  resolution: "@hebcal/hdate@npm:0.23.1"
-  checksum: 10c0/332dbb83cf1b2e4bb8620807a91f2363d56f0ce7b48e29e9aaeb084d54ba4222e492f628374559b5f321a23f96490806f6d50b32f0fdf3506dc24e1e55fafe16
+"@hebcal/hdate@npm:^0.23.3":
+  version: 0.23.3
+  resolution: "@hebcal/hdate@npm:0.23.3"
+  checksum: 10c0/e0c64cafaed88c7b4fc3f827216310290068cb3b7d730043558cca0441e3c6b8764eeae9c5072ddf97118f68c1d0e3c807d469d38ddaf61a76a6ddf8de600ca0
   languageName: node
   linkType: hard
 
@@ -4760,7 +4760,7 @@ __metadata:
   resolution: "my-remix-app@workspace:."
   dependencies:
     "@googleapis/sheets": "npm:^18.3.0"
-    "@hebcal/core": "npm:^6.17.1"
+    "@hebcal/core": "npm:^6.17.2"
     "@react-router/dev": "npm:^8.5.5"
     "@react-router/fs-routes": "npm:^8.5.5"
     "@react-router/node": "npm:^8.5.5"
